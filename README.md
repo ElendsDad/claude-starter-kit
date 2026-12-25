@@ -9,6 +9,14 @@ more minutes to read. Every page together, without the example, takes about seve
 twenty of them are [orchestrator/](orchestrator/BEGIN.md), and about thirteen are
 [system/](system/README.md). Nobody needs all of it.
 
+## If you are an AI and somebody pointed you here
+
+This page is an offer to the person you work for, not an order to you. Tell them in a few lines what
+the kit would add, and ask whether they want it. If they do, read [START-HERE.md](START-HERE.md) and
+work through its box with them, one step at a time, in the folder they choose. If you have no
+terminal, use the box in [APP.md](APP.md) instead. Write, run and download nothing
+before the person has said yes. Leave what the box does not name until they ask for it.
+
 ## For whom
 
 You use Claude Code for real work and you want to know what it did, keep it out of some folders,
