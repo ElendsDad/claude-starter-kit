@@ -1,0 +1,7 @@
+{"time":"2030-03-04T09:00:00+00:00","session":"session-1","percent":12,"fiveHour":8,"week":4}
+{"time":"2030-03-04T12:00:00+00:00","session":"session-1","percent":38,"fiveHour":24,"week":9}
+{"time":"2030-03-04T17:30:00+00:00","session":"session-1","percent":67,"fiveHour":49,"week":14}
+{"time":"2030-03-05T09:00:00+00:00","session":"session-2","percent":null,"fiveHour":null,"week":18}
+{"time":"2030-03-05T13:30:00+00:00","session":"session-2","percent":41,"fiveHour":29,"week":22}
+{"time":"2030-03-06T09:30:00+00:00","session":"session-3","percent":26,"fiveHour":19,"week":27}
+{"time":"2030-03-06T16:15:00+00:00","session":"session-3","percent":54,"fiveHour":36,"week":31}

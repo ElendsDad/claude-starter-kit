@@ -1,0 +1,8 @@
+# Folders Claude must not open. One folder on each line.
+# A name like taxes means the folder taxes inside this project.
+# A full path works too, and so does the home sign at the start.
+# Write the plain path only: no quotes, no /** and nothing after it.
+# The self-test is red for a folder that is not there.
+# Lines that begin with # do nothing.
+#
+# example-private-papers
